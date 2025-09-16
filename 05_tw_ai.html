@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <!-- 문서의 문자 인코딩을 UTF-8로 설정하여 한글 깨짐을 방지합니다. -->
+    <meta charset="UTF-8" />
+    <!-- 뷰포트 설정을 통해 모든 기기에서 웹페이지가 올바르게 보이도록 합니다. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Awesome AI - 혁신적인 AI 솔루션</title>
+    <!-- Tailwind CSS Play CDN 스크립트: 빌드 과정 없이 Tailwind CSS를 사용할 수 있게 해줍니다. -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      // Tailwind CSS의 기본 설정을 확장할 수 있습니다.
+      // 예를 들어, 새로운 색상이나 글꼴을 추가할 수 있습니다.
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              primary: "#4f46e5", // 'indigo-600' 색상을 'primary'로 재정의하여 사용
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+  <!-- bg-gray-50: 전체 페이지에 옅은 회색 배경색을 적용합니다. -->
+  <!-- text-gray-800: 기본 텍스트 색상을 지정합니다. -->
+  <body class="bg-gray-50 text-gray-800">
+    <!-- 1. 헤더 및 네비게이션 -->
+    <!-- bg-white/80: 흰색 배경에 80%의 투명도를 적용합니다. -->
+    <!-- backdrop-blur-sm: 배경을 약간 흐리게 만들어 유리 효과를 줍니다. -->
+    <!-- sticky top-0 z-50: 스크롤 시 상단에 고정되는 헤더를 만듭니다. -->
+    <header class="bg-white/80 backdrop-blur-sm sticky top-0 z-50">
+      <!-- max-w-7xl: 최대 너비를 제한하여 큰 화면에서도 콘텐츠가 너무 넓어지지 않게 합니다. -->
+      <!-- mx-auto: 좌우 마진을 자동으로 설정하여 중앙에 정렬합니다. -->
+      <!-- flex items-center justify-between: Flexbox를 사용하여 자식 요소들을 정렬합니다. (수직 중앙, 수평 양끝 정렬) -->
+      <nav
+        class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between h-16"
+      >
+        <!-- 로고 -->
+        <div class="font-bold text-2xl text-primary">
+          <a href="#">Awesome AI</a>
+        </div>
+        <!-- 네비게이션 링크 -->
+        <div class="hidden sm:flex sm:space-x-8">
+          <!-- sm:flex: 작은 화면(sm) 이상에서 flexbox로 표시됩니다. 그 이하에서는 숨겨집니다. -->
+          <a href="#features" class="text-gray-600 hover:text-primary"
+            >주요 기능</a
+          >
+          <a href="#pricing" class="text-gray-600 hover:text-primary">가격</a>
+          <a href="#contact" class="text-gray-600 hover:text-primary"
+            >문의하기</a
+          >
+        </div>
+      </nav>
+    </header>
+
+    <!-- 메인 콘텐츠 영역 -->
+    <main>
+      <!-- 2. Hero 섹션: 제품의 핵심 가치를 전달하는 첫 화면 -->
+      <section class="py-20 sm:py-32">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+          <!-- text-4xl: 텍스트 크기를 4xl로 설정합니다. -->
+          <!-- font-extrabold: 글꼴 두께를 가장 두껍게 설정합니다. -->
+          <!-- tracking-tight: 글자 간격(자간)을 좁게 조절합니다. -->
+          <!-- sm:text-6xl: 작은 화면(sm) 이상에서 텍스트 크기를 6xl로 키웁니다. -->
+          <h1 class="text-4xl font-extrabold tracking-tight sm:text-6xl">
+            당신의 비즈니스를 위한<br />
+            <span class="text-primary">가장 스마트한 AI 솔루션</span>
+          </h1>
+          <!-- mt-6: 상단 마진을 추가합니다. -->
+          <!-- max-w-2xl: 문단의 최대 너비를 제한하여 가독성을 높입니다. -->
+          <!-- text-lg: 텍스트 크기를 크게 설정합니다. -->
+          <p class="mt-6 max-w-2xl mx-auto text-lg text-gray-600">
+            Awesome AI는 반복적인 업무를 자동화하고, 데이터 기반의 인사이트를
+            제공하여 당신의 비즈니스 성장을 가속화합니다.
+          </p>
+          <!-- mt-10: 상단 마진을 크게 추가합니다. -->
+          <!-- flex items-center justify-center gap-x-6: 버튼들을 가로로 중앙 정렬하고 간격을 줍니다. -->
+          <div class="mt-10 flex items-center justify-center gap-x-6">
+            <!-- bg-primary: 기본 배경색을 'primary'로 지정합니다. (위에서 정의한 색상) -->
+            <!-- rounded-md: 모서리를 둥글게 만듭니다. -->
+            <!-- px-3.5 py-2.5: 좌우, 상하 패딩을 설정합니다. -->
+            <!-- hover:bg-indigo-500: 마우스를 올렸을 때의 배경색을 지정합니다. -->
+            <a
+              href="#"
+              class="rounded-md bg-primary px-3.5 py-2.5 text-sm font-semibold text-white shadow-sm hover:bg-indigo-500"
+              >무료로 시작하기</a
+            >
+            <a href="#" class="text-sm font-semibold leading-6 text-gray-900"
+              >더 알아보기 <span aria-hidden="true">→</span></a
+            >
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. 주요 기능(Features) 섹션 -->
+      <section id="features" class="py-20 sm:py-32 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="text-center">
+            <h2 class="text-3xl font-bold tracking-tight sm:text-4xl">
+              생산성을 극대화하는 강력한 기능
+            </h2>
+            <p class="mt-4 text-lg text-gray-600">
+              단순한 자동화를 넘어, 비즈니스의 핵심을 꿰뚫는 통찰력을
+              제공합니다.
+            </p>
+          </div>
+          <!-- mt-16: 상단에 큰 마진을 줍니다. -->
+          <!-- grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-3: 반응형 그리드 레이아웃을 만듭니다. -->
+          <!-- 화면 크기에 따라 1단, 2단, 3단으로 자동 변경됩니다. -->
+          <div
+            class="mt-16 grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-3"
+          >
+            <!-- 각 기능 카드를 나타냅니다. -->
+            <div class="rounded-lg bg-gray-50 p-8">
+              <h3 class="text-xl font-semibold">업무 자동화</h3>
+              <p class="mt-2 text-gray-600">
+                반복적이고 시간이 많이 소요되는 작업을 자동화하여 팀이 더 중요한
+                일에 집중할 수 있도록 합니다.
+              </p>
+            </div>
+            <div class="rounded-lg bg-gray-50 p-8">
+              <h3 class="text-xl font-semibold">데이터 분석</h3>
+              <p class="mt-2 text-gray-600">
+                복잡한 데이터를 실시간으로 분석하고, 비즈니스 의사결정에 필요한
+                핵심 인사이트를 도출합니다.
+              </p>
+            </div>
+            <div class="rounded-lg bg-gray-50 p-8">
+              <h3 class="text-xl font-semibold">맞춤형 리포트</h3>
+              <p class="mt-2 text-gray-600">
+                사용자 정의 가능한 대시보드와 리포트를 통해 원하는 데이터를
+                한눈에 파악할 수 있습니다.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- 4. 푸터(Footer) 영역 -->
+    <footer id="contact" class="bg-gray-900 text-white">
+      <div class="max-w-7xl mx-auto py-12 px-4 sm:px-6 lg:px-8 text-center">
+        <p>&copy; 2024 Awesome AI. All rights reserved.</p>
+        <p class="mt-2 text-sm text-gray-400">문의: contact@awesome-ai.com</p>
+      </div>
+    </footer>
+  </body>
+</html>
